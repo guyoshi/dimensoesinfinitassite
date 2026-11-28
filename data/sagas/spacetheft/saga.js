@@ -19,7 +19,7 @@ window.DI_SAGAS["spacetheft"] = {
     {
       "id": "livro-2",
       "order": 2,
-      "name": "Livro 2",
+      "name": "O Astrolábio de Arcturus",
       "status": "locked",
       "stageLabel": "Em preparação",
       "entry": "spacetheft-livro-2.html",
