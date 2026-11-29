@@ -2588,6 +2588,11 @@
       "sourceSha256": "1a570385eb55860675213347e664e76e1d4ae7b50fde8ec1a2ce1c11046844ce"
     },
     {
+      "sitePath": "assets/books/spacetheft/o-astrolabio-de-arcturus/cover.webp",
+      "sourcePath": "Spacetheft/2 - O Astrolábio de Arcturus/02 - Assets/Capas/capa.png",
+      "sourceSha256": "c258e8631a1f3729ba8bc910b9f8bfe47c8ea1d66d19609f1482edb38aea40d2"
+    },
+    {
       "sitePath": "assets/books/viajantes-dimensionais/a-patrulha-de-korvo/chapters/chapter-01.webp",
       "sourcePath": "Viajantes Dimensionais/1 - A Patrulha de Korvo/02 - Assets/Capitulos/01 - A Luz na Escuridão.png",
       "sourceSha256": "66141519ec5ecb2ecce75f6e96154efbacd8f15ab823cf9e2c1e1f8b88510668"
@@ -3333,6 +3338,7 @@
     "assets/books/spacetheft/a-lenda-da-aurora/contemplative/ship-v1.webp",
     "assets/books/spacetheft/a-lenda-da-aurora/contemplative/space-v1.webp",
     "assets/books/spacetheft/a-lenda-da-aurora/contemplative/window-v1.webp",
+    "assets/books/spacetheft/o-astrolabio-de-arcturus/cover-clean.webp",
     "assets/books/viajantes-dimensionais/a-mascara-do-contracanto/chapters/chapter-01.webp",
     "assets/books/viajantes-dimensionais/a-mascara-do-contracanto/cover-sem-texto.webp",
     "assets/books/viajantes-dimensionais/a-mascara-do-contracanto/cover.webp",
@@ -3346,6 +3352,7 @@
     "assets/books/viajantes-dimensionais/a-patrulha-de-korvo/characters/leon.webp",
     "assets/books/viajantes-dimensionais/a-patrulha-de-korvo/characters/lucas-veline.webp",
     "assets/books/viajantes-dimensionais/a-patrulha-de-korvo/characters/seraphina.webp",
+    "assets/branding/o-astrolabio-de-arcturus/logo-light.webp",
     "assets/shared/reference/alianca-contra-kaendar.webp",
     "assets/shared/reference/ash-sprite-01.webp",
     "assets/shared/reference/ash-sprite-02.webp",

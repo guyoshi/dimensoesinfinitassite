@@ -1,9 +1,9 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-11-29",
   "formatPolicy": "webp-only",
   "namingPolicy": "ascii-kebab-case",
-  "count": 719,
+  "count": 720,
   "assets": [
     {
       "path": "assets/books/ciclo-de-jesed/dinastia-polar/chapters/chapter-01.webp",
@@ -7194,6 +7194,16 @@
       "height": 941,
       "sizeBytes": 411432,
       "sha256": "d064807e2ebdef9fd823a4b75ba769e0b589a9248d28ad071e833692d1ea03a2"
+    },
+    {
+      "path": "assets/books/spacetheft/o-astrolabio-de-arcturus/cover.webp",
+      "filename": "cover.webp",
+      "category": "books/spacetheft/o-astrolabio-de-arcturus",
+      "extension": ".webp",
+      "width": 1024,
+      "height": 1536,
+      "sizeBytes": 775770,
+      "sha256": "9d97d36b86bb59c712c4e4b04770b3a67449e760a276c7d5af6d55cb09bc37c5"
     }
   ]
 }
