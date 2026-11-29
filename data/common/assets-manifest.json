@@ -4032,8 +4032,8 @@
       "extension": ".webp",
       "width": 1024,
       "height": 1536,
-      "sizeBytes": 444366,
-      "sha256": "002e7e0500cc54164acf059ee432f2369e018576dcbae45667cd7b2c0b3236c6"
+      "sizeBytes": 460788,
+      "sha256": "c09e1c7701df1573dd3aaae9c7da7f12bcbfa54a0cf8e71b309caf92c9c87357"
     },
     {
       "path": "assets/branding/a-lenda-da-aurora/logo-light.webp",
@@ -7202,8 +7202,8 @@
       "extension": ".webp",
       "width": 1024,
       "height": 1536,
-      "sizeBytes": 775770,
-      "sha256": "9d97d36b86bb59c712c4e4b04770b3a67449e760a276c7d5af6d55cb09bc37c5"
+      "sizeBytes": 770014,
+      "sha256": "e99c51edd2be4a66acf551fc5f76810a8ae368027f7f70ff61b5174e1ff5b7dd"
     }
   ]
 }
