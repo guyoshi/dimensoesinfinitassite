@@ -6,7 +6,8 @@
   <meta name="theme-color" content="#05030d" />
   <meta name="description" content="Dimensões Infinitas — arquivo pessoal de histórias, personagens e mundos." />
   <title>Dimensões Infinitas</title>
-  <link rel="stylesheet" href="app/portal/styles.css?v=20261020a" />
+  <link rel="stylesheet" href="app/portal/styles.css?v=20261129a" />
+  <link rel="stylesheet" href="app/portal/cover-gallery.css?v=20261129a" />
 </head>
 <body>
   <div id="stars" class="stars-layer" aria-hidden="true"></div>
@@ -20,6 +21,13 @@
       <img class="portal-logo" src="assets/dimensoes-infinitas-logo-white.webp" alt="Dimensões Infinitas" onerror="this.hidden=true;this.nextElementSibling.hidden=false">
       <h1 class="portal-logo-fallback" hidden>Dimensões Infinitas</h1>
       <p class="subtitle">Um arquivo interligado de personagens, relações, mundos, acontecimentos e consequências.</p>
+      <div class="portal-cover-entry">
+        <a class="portal-cover-entry-link" href="#/capas" aria-label="Abrir a galeria de todas as capas de livros">
+          <span class="portal-cover-entry-icon" aria-hidden="true">▧</span>
+          <span class="portal-cover-entry-copy"><strong>Galeria de capas</strong><small>Explore todas as capas, série por série</small></span>
+          <span class="portal-cover-entry-chevron" aria-hidden="true">›</span>
+        </a>
+      </div>
       <section class="card-grid" id="sagaGrid"></section>
     </div>
     <div id="bookView" class="view is-hidden">
@@ -31,7 +39,33 @@
       <section class="card-grid books" id="bookGrid"></section>
     </div>
     <div id="detailView" class="view is-hidden"></div>
+    <div id="coversView" class="view is-hidden">
+      <button class="back-link" type="button" data-back="sagas">← Voltar às séries</button>
+      <p class="kicker">O universo em capas</p>
+      <h1 class="section-title">Galeria de capas</h1>
+      <p class="subtitle">Todas as capas que já ganharam forma, reunidas por série. Clique numa capa para admirá-la em tela cheia e passe para a próxima.</p>
+      <div id="coverGalleryGroups" class="portal-cover-groups"></div>
+    </div>
   </main>
+  <dialog id="coverLightbox" class="portal-cover-lightbox" aria-label="Visualizador de capas">
+    <div class="portal-cover-lightbox-layout">
+      <header class="portal-cover-lightbox-top">
+        <span class="portal-cover-lightbox-label">Galeria de capas</span>
+        <span id="coverLightboxCount" class="portal-cover-lightbox-count" aria-live="polite"></span>
+        <button id="coverLightboxClose" class="portal-cover-lightbox-close" type="button" aria-label="Fechar visualização">✕</button>
+      </header>
+      <div class="portal-cover-lightbox-stage">
+        <button id="coverLightboxPrev" class="portal-cover-lightbox-arrow prev" type="button" aria-label="Capa anterior">‹</button>
+        <img id="coverLightboxImage" class="portal-cover-lightbox-image" alt="" />
+        <button id="coverLightboxNext" class="portal-cover-lightbox-arrow next" type="button" aria-label="Próxima capa">›</button>
+      </div>
+      <footer class="portal-cover-lightbox-footer">
+        <span id="coverLightboxSaga" class="portal-cover-lightbox-saga"></span>
+        <strong id="coverLightboxTitle" class="portal-cover-lightbox-title"></strong>
+        <span class="portal-cover-lightbox-help">← → para navegar · Esc para fechar · Arraste no telemóvel</span>
+      </footer>
+    </div>
+  </dialog>
   <div class="portal-controls" aria-label="Controles da atmosfera"><button id="portalMusic" class="portal-music" type="button" aria-pressed="false" title="Ligar música ambiente"><span class="music-symbol" aria-hidden="true">♪</span><span class="music-label">Música</span></button></div>
   <script src="app/portal/data.js"></script>
   <script src="data/sagas/spacetheft/saga.js"></script>
@@ -40,6 +74,7 @@
   <script src="data/sagas/a-uniao/saga.js"></script>
   <script src="data/sagas/misterio-oculto/saga.js"></script>
   <script src="data/sagas/edelin-lys/saga.js"></script>
-  <script src="app/portal/app.js?v=20261020a"></script>
+  <script src="app/portal/cover-gallery.js?v=20261129a"></script>
+  <script src="app/portal/app.js?v=20261129a"></script>
 </body>
 </html>
