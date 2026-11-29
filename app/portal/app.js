@@ -9,7 +9,8 @@
   const views = {
     sagas: document.getElementById('sagaView'),
     books: document.getElementById('bookView'),
-    detail: detailView
+    detail: detailView,
+    covers: document.getElementById('coversView')
   };
   const externalPages = { 'ruinas-dos-ceus': 'ruinas.html', 'guerras-de-sangue': 'guerras.html', 'dinastia-polar': 'dinastia-polar.html', 'herdeiros-das-cinzas': 'herdeiros-das-cinzas.html' };
   const previewableBooks = new Set(['dinastia-polar', 'herdeiros-das-cinzas']);
@@ -90,10 +91,12 @@
   function route() {
     const hash = location.hash.replace(/^#\//, '');
     const [base, id] = hash.split('/');
-    if (base === 'books') { renderBooks(); showView('books'); }
+    if (base === 'capas') { showView('covers'); window.PORTAL_COVER_GALLERY?.render(); }
+    else if (base === 'books') { renderBooks(); showView('books'); }
     else if (base === 'saga' && id) { renderSagaBooks(id); showView('books'); }
     else if (base === 'book' && id) { renderDetail(id); showView('detail'); }
     else { renderSagas(); showView('sagas'); }
+    if (base !== 'capas') window.PORTAL_COVER_GALLERY?.close();
     window.scrollTo(0, 0);
   }
 
