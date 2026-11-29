@@ -44,6 +44,14 @@ Versão estrutural: **0.17.1 — Etapa 16 concluída, organização 0.17 preserv
 - `a-alvorada-das-ilusoes.html` — *Diário Sobrenatural 2: A Alvorada das Ilusões* (em desenvolvimento).
 - Motor em `app/shared/book-engine/`, temas em `app/sagas/<saga>/books/<livro>/`, dados em `data/sagas/<saga>/`. Ver `docs/NOVOS-SITES-ETAPA-3-CONSTRUCAO.md`.
 
+## Galeria de capas do portal (29/11/2026)
+
+- Na página inicial (`index.html`) existe o botão **Galeria de capas**, que abre a rota `#/capas`.
+- As capas são reunidas por série a partir de `app/portal/data.js` (Ciclo de Jesed) e `data/sagas/<saga>/saga.js` (demais séries), sem duplicar ficheiros ou inventar capas para livros que ainda não as possuem.
+- O visualizador em tela cheia permite anterior/próximo, setas do teclado, Escape, gesto lateral em telas táteis, título, série e contador global.
+- Código próprio em `app/portal/cover-gallery.js` e `app/portal/cover-gallery.css`. Ao adicionar um novo `cover` válido ao catálogo da saga, a galeria passa a incluí-lo automaticamente.
+- Verificações estáticas feitas; a validação visual em navegador e no GitHub Pages permanece recomendada.
+
 ## Entradas públicas
 
 - `index.html` — portal de Dimensões Infinitas.
