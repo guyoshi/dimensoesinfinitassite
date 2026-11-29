@@ -1,0 +1,50 @@
+/* Galeria editorial de capas do Portal Literário. */
+.portal-cover-entry{display:flex;justify-content:center;margin:-9px auto 34px}
+.portal-cover-entry-link{display:flex;align-items:center;gap:14px;max-width:100%;padding:14px 21px;border:1px solid rgba(166,217,255,.5);border-radius:18px;background:linear-gradient(125deg,rgba(49,39,92,.88),rgba(8,21,39,.86));box-shadow:0 12px 32px rgba(0,0,0,.26),inset 0 0 28px rgba(122,98,249,.12);text-decoration:none;color:#f6f7ff;transition:transform .22s ease,border-color .22s ease,box-shadow .22s ease}
+.portal-cover-entry-link:hover{transform:translateY(-3px);border-color:#9beaff;box-shadow:0 15px 40px rgba(88,174,255,.16)}
+.portal-cover-entry-link:focus-visible,.portal-cover-tile:focus-visible,.portal-cover-lightbox button:focus-visible{outline:2px solid #9deaff;outline-offset:4px}
+.portal-cover-entry-icon{font-size:2rem;color:#c5d4ff;line-height:1}
+.portal-cover-entry-copy{display:grid;gap:3px}
+.portal-cover-entry-copy strong{font-size:1.04rem;letter-spacing:.025em}
+.portal-cover-entry-copy small{color:#aba9d0;font-size:.81rem}
+.portal-cover-entry-chevron{margin-left:8px;font-size:1.9rem;color:#9beaff}
+.portal-cover-groups{display:grid;gap:42px}
+.portal-cover-group{min-width:0}
+.portal-cover-group-heading{display:flex;align-items:baseline;gap:14px;margin:0 0 18px;padding-bottom:12px;border-bottom:1px solid rgba(171,166,239,.27)}
+.portal-cover-group-heading h2{margin:0;color:#faf8ff;font-size:clamp(1.3rem,2.4vw,1.8rem);font-weight:600}
+.portal-cover-group-count{font:400 .78rem Georgia,serif;color:#b1afd3;white-space:nowrap}
+.portal-cover-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px}
+.portal-cover-tile{min-width:0;padding:0;border:1px solid rgba(154,154,220,.28);border-radius:15px;overflow:hidden;background:rgba(18,13,35,.83);color:inherit;text-align:left;cursor:zoom-in;box-shadow:0 13px 36px rgba(0,0,0,.33);transition:transform .22s ease,border-color .22s ease,box-shadow .22s ease}
+.portal-cover-tile:hover{transform:translateY(-5px);border-color:rgba(127,225,255,.77);box-shadow:0 18px 38px rgba(67,117,198,.19)}
+.portal-cover-artwork{display:block;width:100%;aspect-ratio:2/3;background:radial-gradient(circle at 30% 20%,rgba(87,82,147,.5),rgba(6,5,15,.95));overflow:hidden}
+.portal-cover-thumbnail{display:block;width:100%;height:100%;object-fit:contain;transition:transform .3s ease}
+.portal-cover-tile:hover .portal-cover-thumbnail{transform:scale(1.035)}
+.portal-cover-caption{display:grid;gap:5px;padding:12px 13px 15px;min-height:74px}
+.portal-cover-caption small{font-size:.67rem;letter-spacing:.12em;text-transform:uppercase;color:#b6b0d7}
+.portal-cover-caption strong{font-size:.93rem;line-height:1.3;font-weight:600;color:#f5f2ff}
+.portal-cover-unavailable{cursor:not-allowed;opacity:.5}
+.portal-cover-missing{height:100%;display:grid;place-items:center;padding:15px;text-align:center;color:#bbb3d8;font-size:.75rem}
+.portal-cover-empty{text-align:center;color:#bbb3d8}
+.portal-cover-lightbox{position:fixed;inset:0;width:100%;max-width:none;height:100vh;height:100dvh;max-height:none;margin:0;padding:0;border:0;background:#03040b;color:#f1eefc;overflow:hidden}
+.portal-cover-lightbox::backdrop{background:rgba(1,1,7,.98)}
+.portal-cover-lightbox-layout{display:flex;flex-direction:column;height:100%;min-height:0}
+.portal-cover-lightbox-top{display:flex;align-items:center;justify-content:space-between;gap:16px;flex:0 0 auto;padding:15px max(16px,3vw);border-bottom:1px solid rgba(190,193,245,.14)}
+.portal-cover-lightbox-label{font-size:.91rem;letter-spacing:.06em;color:#d9d4ef}
+.portal-cover-lightbox-count{font:400 .85rem Georgia,serif;color:#bdb8d9;margin-left:auto}
+.portal-cover-lightbox-close,.portal-cover-lightbox-arrow{display:grid;place-items:center;flex:none;border:1px solid rgba(188,190,228,.32);background:rgba(14,15,34,.84);color:#fff;cursor:pointer;transition:background .2s ease,border-color .2s ease}
+.portal-cover-lightbox-close:hover,.portal-cover-lightbox-arrow:hover{background:#262344;border-color:#accbff}
+.portal-cover-lightbox-close{height:42px;width:42px;border-radius:50%;font-size:1.1rem}
+.portal-cover-lightbox-stage{display:flex;align-items:center;justify-content:center;position:relative;min-height:0;flex:1;padding:10px 68px}
+.portal-cover-lightbox-image{display:block;max-width:100%;max-height:100%;height:auto;width:auto;object-fit:contain;filter:drop-shadow(0 15px 35px rgba(0,0,0,.6))}
+.portal-cover-lightbox-arrow{position:absolute;top:50%;transform:translateY(-50%);height:52px;width:52px;border-radius:50%;font:400 2.2rem/1 Georgia,serif;z-index:2}
+.portal-cover-lightbox-arrow.prev{left:16px}
+.portal-cover-lightbox-arrow.next{right:16px}
+.portal-cover-lightbox-footer{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;flex:0 0 auto;min-height:99px;padding:14px 12px 18px;text-align:center;background:linear-gradient(0deg,#090a19,rgba(8,8,21,.45))}
+.portal-cover-lightbox-saga{color:#abcafa;font-size:.76rem;letter-spacing:.13em;text-transform:uppercase}
+.portal-cover-lightbox-title{font-size:clamp(1.02rem,2.4vw,1.46rem);line-height:1.2}
+.portal-cover-lightbox-help{margin-top:5px;color:#9291ac;font-size:.73rem}
+body.portal-cover-viewing{overflow:hidden}
+@media(max-width:1000px){.portal-cover-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:700px){.portal-cover-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.portal-cover-groups{gap:31px}}
+@media(max-width:520px){.portal-cover-entry-link{padding:12px 15px;gap:11px}.portal-cover-entry-copy strong{font-size:.95rem}.portal-cover-entry-copy small{font-size:.71rem}.portal-cover-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.portal-cover-group-heading{gap:9px}.portal-cover-caption{min-height:69px;padding:10px}.portal-cover-caption strong{font-size:.84rem}.portal-cover-lightbox-top{padding:9px 12px}.portal-cover-lightbox-close{height:38px;width:38px}.portal-cover-lightbox-stage{padding:8px 18px 54px}.portal-cover-lightbox-arrow{height:42px;width:42px;top:auto;bottom:5px;transform:none;font-size:1.9rem}.portal-cover-lightbox-arrow.prev{left:calc(50% - 51px)}.portal-cover-lightbox-arrow.next{right:calc(50% - 51px)}.portal-cover-lightbox-footer{min-height:94px}.portal-cover-lightbox-help{font-size:.63rem}}
+@media(prefers-reduced-motion:reduce){.portal-cover-entry-link,.portal-cover-tile,.portal-cover-thumbnail,.portal-cover-lightbox button{transition:none!important}}
