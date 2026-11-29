@@ -2665,3 +2665,15 @@ A próxima IA deve começar pela Etapa 17 usando o pacote completo 0.16.1. Deve 
 - **Correção isolada ao Livro I:** `app/sagas/viajantes-dimensionais/books/a-patrulha-de-korvo/theme.css` deixa `content:none` em `.panel::after,.card::after,.chcard::after,.book::after`; mantêm-se cores, fontes, molduras, imagens, animações restantes e navegação. A atmosfera de fundo `.fx-dots` continua existente, mas mais suave (opacidade 0,15; raios menores; malha 18 × 18 px) e em ecrãs até 680 px usa 0,08.
 - **Cache:** `a-patrulha-de-korvo.html` passa a usar `theme.css?v=20261118a` para evitar que o browser mantenha o pontilhado antigo.
 - **Validação:** sintaxe das chaves CSS, remoção do overlay nos cartões, nova opacidade de fundo e versão de cache verificadas no código do repositório. **Ainda não testado visualmente no navegador / em GitHub Pages**. O layout dos demais livros e o conteúdo narrativo não foram alterados. IDs, capítulos, imagens e links não foram modificados.
+
+
+## Atualização pontual — 29/11/2026 — galeria geral de capas do portal
+
+- **Solicitação do autor:** na tela-base de escolha de séries, disponibilizar uma galeria para admirar todas as capas, agrupadas por série e navegáveis em tela cheia.
+- **Entrada:** adicionado botão “Galeria de capas” na página inicial `index.html`; nova rota `#/capas` integrada ao controlador `app/portal/app.js` sem modificar rotas ou páginas de livros existentes.
+- **Fonte de dados:** `app/portal/cover-gallery.js` utiliza `window.PORTAL_DATA.books` para Ciclo de Jesed e `window.DI_SAGAS[id].books` para as demais séries. Exibe apenas as capas com caminho cadastrado, inclusive de livros em preparação. Não cria arte fictícia nem oferece clique de leitura para obras bloqueadas.
+- **Inventário atual:** 10 capas WebP existentes: quatro de Ciclo de Jesed, duas de Diário Sobrenatural, duas de Spacetheft e duas de Viajantes Dimensionais. Grupos sem capas ainda não são apresentados.
+- **Experiência:** cartões por série, lightbox modal nativo `<dialog>` cobrindo o viewport, navegação global e circular anterior/próximo, setas de teclado, Escape, swipe horizontal em mobile, contador e indicação de série/livro. Botões com rótulos acessíveis, retorno de foco e foco visível, imagens miniatura com lazy load, pré-carga das vizinhas e preferência de movimento reduzido.
+- **Arquivos criados:** `app/portal/cover-gallery.js`, `app/portal/cover-gallery.css`. **Arquivos alterados:** `index.html`, `app/portal/app.js`, `README.md`, `PLANO-MESTRE-E-HISTORICO.md`. A versão de cache da página passou a `20261129a`.
+- **Verificações estáticas:** sintaxe dos dois JavaScripts conferida; inclusão do botão, rota, modal, ordem de scripts, navegação por teclado/toque e equilíbrio de chaves CSS verificados. A publicação em GitHub Pages e a navegação visual em dispositivo real ainda devem ser testadas, sem afirmar teste visual já realizado.
+- **Preservação:** sem alterações de IDs canônicos, manuscritos, fichas, capas ou rotas existentes.
