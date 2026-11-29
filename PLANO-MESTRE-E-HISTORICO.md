@@ -2677,3 +2677,9 @@ A próxima IA deve começar pela Etapa 17 usando o pacote completo 0.16.1. Deve 
 - **Arquivos criados:** `app/portal/cover-gallery.js`, `app/portal/cover-gallery.css`. **Arquivos alterados:** `index.html`, `app/portal/app.js`, `README.md`, `PLANO-MESTRE-E-HISTORICO.md`. A versão de cache da página passou a `20261129a`.
 - **Verificações estáticas:** sintaxe dos dois JavaScripts conferida; inclusão do botão, rota, modal, ordem de scripts, navegação por teclado/toque e equilíbrio de chaves CSS verificados. A publicação em GitHub Pages e a navegação visual em dispositivo real ainda devem ser testadas, sem afirmar teste visual já realizado.
 - **Preservação:** sem alterações de IDs canônicos, manuscritos, fichas, capas ou rotas existentes.
+
+## Atualização pontual — 29/11/2026 — título oficial de Spacetheft III
+
+- Decisão do autor: **O Império Prateado** é o título oficial do terceiro volume de Spacetheft.
+- Atualizados `data/sagas/spacetheft/saga.js` e `data/common/sagas-registry.json`, com origem `Spacetheft/3 - O Império Prateado` e entrada `o-imperio-prateado.html`. A rota antiga redireciona para a nova. ID `livro-3`, estado bloqueado, ausência de capa e de capítulos publicados preservados.
+- Nenhuma entidade narrativa criada/removida ou ID alterado. Validação estática do JSON e correspondência dos caminhos novos; execução dos testes completos e deploy não verificados.

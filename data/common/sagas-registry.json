@@ -70,11 +70,11 @@
         {
           "id": "livro-3",
           "order": 3,
-          "name": "Livro 3",
+          "name": "O Império Prateado",
           "status": "locked",
           "stage": "planejado",
-          "entry": "spacetheft-livro-3.html",
-          "sourceFolder": "Spacetheft/3 - Livro 3",
+          "entry": "o-imperio-prateado.html",
+          "sourceFolder": "Spacetheft/3 - O Império Prateado",
           "expectedChapters": null,
           "icon": "compass",
           "cover": null

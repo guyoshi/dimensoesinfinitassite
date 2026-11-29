@@ -29,10 +29,10 @@ window.DI_SAGAS["spacetheft"] = {
     {
       "id": "livro-3",
       "order": 3,
-      "name": "Livro 3",
+      "name": "O Império Prateado",
       "status": "locked",
       "stageLabel": "Em preparação",
-      "entry": "spacetheft-livro-3.html",
+      "entry": "o-imperio-prateado.html",
       "cover": null,
       "icon": "stars"
     },
