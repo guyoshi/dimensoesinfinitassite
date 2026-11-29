@@ -9,7 +9,7 @@
   addEventListener('keydown',e=>{if(e.key==='Escape'){e.preventDefault();close();}});
   document.addEventListener('click',e=>{if(e.target.closest('[data-close-contemplative],#frameBack')){e.preventDefault();close();}});
   const legacy={'guerras-de-sangue':'guerras','dinastia-polar':'polar','herdeiros-das-cinzas':'cinzas','coracao-de-poeira':'dust'};
-  const modern={'a-lenda-da-aurora':['spacetheft','st'],'a-patrulha-de-korvo':['viajantes-dimensionais','vd'],'os-elos-das-sombras':['diario-sobrenatural','ds1'],'a-alvorada-das-ilusoes':['diario-sobrenatural','ds2']};
+  const modern={'o-astrolabio-de-arcturus':['spacetheft','st2'],'a-lenda-da-aurora':['spacetheft','st'],'a-patrulha-de-korvo':['viajantes-dimensionais','vd'],'os-elos-das-sombras':['diario-sobrenatural','ds1'],'a-alvorada-das-ilusoes':['diario-sobrenatural','ds2']};
   async function start(){
     if(book==='ruinas-dos-ceus'){
       const base='app/sagas/ciclo-de-jesed/books/ruinas-dos-ceus/experience/';

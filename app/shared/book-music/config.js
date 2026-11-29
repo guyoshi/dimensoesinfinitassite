@@ -17,6 +17,12 @@ window.BOOK_MUSIC_CONFIG = Object.freeze({
       "assets/books/spacetheft/a-lenda-da-aurora/audio.mp3"
     ]
   },
+  "o-astrolabio-de-arcturus": {
+    title: "O Astrolábio de Arcturus",
+    files: [
+      "assets/books/spacetheft/o-astrolabio-de-arcturus/audio.mp3"
+    ]
+  },
   "a-patrulha-de-korvo": {
     title: "A Patrulha de Korvo",
     files: [

@@ -55,16 +55,17 @@
           ]
         },
         {
-          "id": "livro-2",
+          "id": "o-astrolabio-de-arcturus",
           "order": 2,
-          "name": "Livro 2",
-          "status": "locked",
-          "stage": "planejado",
-          "entry": "spacetheft-livro-2.html",
-          "sourceFolder": "Spacetheft/2 - Livro 2",
-          "expectedChapters": null,
+          "name": "O Astrolábio de Arcturus",
+          "status": "active",
+          "stage": "em-escrita",
+          "entry": "o-astrolabio-de-arcturus.html",
+          "sourceFolder": "Spacetheft/2 - O Astrolábio de Arcturus",
+          "expectedChapters": 27,
           "icon": "compass",
-          "cover": null
+          "cover": {"source": "Spacetheft/2 - O Astrolábio de Arcturus/02 - Assets/Capas/capa.png", "site": "assets/books/spacetheft/o-astrolabio-de-arcturus/cover.webp", "present": true},
+          "siteAssets": "assets/books/spacetheft/o-astrolabio-de-arcturus"
         },
         {
           "id": "livro-3",

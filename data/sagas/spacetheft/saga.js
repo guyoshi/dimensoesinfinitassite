@@ -17,13 +17,13 @@ window.DI_SAGAS["spacetheft"] = {
       "icon": "stars"
     },
     {
-      "id": "livro-2",
+      "id": "o-astrolabio-de-arcturus",
       "order": 2,
       "name": "O Astrolábio de Arcturus",
-      "status": "locked",
-      "stageLabel": "Em preparação",
-      "entry": "spacetheft-livro-2.html",
-      "cover": null,
+      "status": "active",
+      "stageLabel": "Em desenvolvimento",
+      "entry": "o-astrolabio-de-arcturus.html",
+      "cover": "assets/books/spacetheft/o-astrolabio-de-arcturus/cover.webp",
       "icon": "stars"
     },
     {
