@@ -23,6 +23,12 @@ window.BOOK_MUSIC_CONFIG = Object.freeze({
       "assets/books/spacetheft/o-astrolabio-de-arcturus/audio.mp3"
     ]
   },
+  "o-imperio-prateado": {
+    title: "O Império Prateado",
+    files: [
+      "assets/books/spacetheft/o-imperio-prateado/audio.mp3"
+    ]
+  },
   "a-patrulha-de-korvo": {
     title: "A Patrulha de Korvo",
     files: [

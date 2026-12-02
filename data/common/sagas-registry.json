@@ -64,20 +64,29 @@
           "sourceFolder": "Spacetheft/2 - O Astrolábio de Arcturus",
           "expectedChapters": 27,
           "icon": "compass",
-          "cover": {"source": "Spacetheft/2 - O Astrolábio de Arcturus/02 - Assets/Capas/capa.png", "site": "assets/books/spacetheft/o-astrolabio-de-arcturus/cover.webp", "present": true},
+          "cover": {
+            "source": "Spacetheft/2 - O Astrolábio de Arcturus/02 - Assets/Capas/capa.png",
+            "site": "assets/books/spacetheft/o-astrolabio-de-arcturus/cover.webp",
+            "present": true
+          },
           "siteAssets": "assets/books/spacetheft/o-astrolabio-de-arcturus"
         },
         {
-          "id": "livro-3",
+          "id": "o-imperio-prateado",
           "order": 3,
           "name": "O Império Prateado",
-          "status": "locked",
-          "stage": "planejado",
+          "status": "active",
+          "stage": "em-escrita",
           "entry": "o-imperio-prateado.html",
           "sourceFolder": "Spacetheft/3 - O Império Prateado",
-          "expectedChapters": null,
+          "expectedChapters": 37,
           "icon": "compass",
-          "cover": null
+          "cover": {
+            "source": "Spacetheft/3 - O Império Prateado/02 - Assets/Capas/capa.png",
+            "site": "assets/books/spacetheft/o-imperio-prateado/cover.webp",
+            "present": true
+          },
+          "siteAssets": "assets/books/spacetheft/o-imperio-prateado"
         },
         {
           "id": "livro-4",

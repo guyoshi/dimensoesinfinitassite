@@ -27,13 +27,13 @@ window.DI_SAGAS["spacetheft"] = {
       "icon": "stars"
     },
     {
-      "id": "livro-3",
+      "id": "o-imperio-prateado",
       "order": 3,
       "name": "O Império Prateado",
-      "status": "locked",
-      "stageLabel": "Em preparação",
+      "status": "active",
+      "stageLabel": "Em desenvolvimento",
       "entry": "o-imperio-prateado.html",
-      "cover": null,
+      "cover": "assets/books/spacetheft/o-imperio-prateado/cover.webp",
       "icon": "stars"
     },
     {
