@@ -76,9 +76,7 @@ window.DI_BOOK.chapters = [
       "oreilly",
       "kord",
       "hardman",
-      "genrir",
-      "malvox",
-      "ruby-noll"
+      "genrir"
     ],
     "places": [
       "arca",
@@ -120,8 +118,6 @@ window.DI_BOOK.chapters = [
       "vek",
       "hardman",
       "seel",
-      "flint",
-      "crux",
       "finch"
     ],
     "places": [
@@ -146,8 +142,7 @@ window.DI_BOOK.chapters = [
       "genrir",
       "hardman",
       "seel",
-      "finch",
-      "skip"
+      "finch"
     ],
     "places": [
       "fera-sideral"
@@ -263,8 +258,7 @@ window.DI_BOOK.chapters = [
       "madame"
     ],
     "places": [
-      "noxara",
-      "silens"
+      "noxara"
     ],
     "details": [
       "O desaparecimento dos registros de Seel não é resolvido por uma recuperação milagrosa de memórias."
@@ -309,7 +303,6 @@ window.DI_BOOK.chapters = [
     ],
     "places": [
       "noxara",
-      "silens",
       "costurada"
     ],
     "details": [
@@ -520,7 +513,6 @@ window.DI_BOOK.chapters = [
     ],
     "places": [
       "noxara",
-      "ala-66",
       "carvoeira",
       "boemia"
     ],
@@ -572,7 +564,7 @@ window.DI_BOOK.chapters = [
       "fera-sideral"
     ],
     "details": [
-      "O engenheiro permanece em Noxara; o reencontro físico com Jasmey ocorrerá posteriormente."
+      "Hardman e Kord permanecem em Noxara enquanto Jasmey e Seel estão sob custódia da Lebargan."
     ]
   },
   {
@@ -613,7 +605,7 @@ window.DI_BOOK.chapters = [
       "andromeda"
     ],
     "details": [
-      "Hardman não está presente na Andrômeda durante a morte de Luna, conforme a revisão autoral mais recente."
+      "A morte de Luna ocorre enquanto Jasmey está afastado da própria tripulação, na companhia dos integrantes da Andrômeda."
     ]
   },
   {
@@ -632,7 +624,7 @@ window.DI_BOOK.chapters = [
       "andromeda"
     ],
     "details": [
-      "A Engenheira não examina os arquivos presencialmente com Hardman nessa etapa; deixa um contato para consultas futuras."
+      "A conversa com a Engenheira transforma a busca de Jasmey: a prioridade passa a ser libertar pessoas."
     ]
   },
   {
@@ -723,8 +715,7 @@ window.DI_BOOK.chapters = [
       "hardman"
     ],
     "places": [
-      "lebargan",
-      "ala-66"
+      "lebargan"
     ],
     "details": [
       "O retorno de O’reilly e Obscuro é consequência da sobrevivência e da ajuda recebida após a destruição da Fera."
@@ -778,8 +769,7 @@ window.DI_BOOK.chapters = [
       "jasmey-badrock"
     ],
     "places": [
-      "lebargan",
-      "ala-66"
+      "lebargan"
     ],
     "details": [
       "A libertação depende de vários grupos, e a família de Buni participa ativamente da própria retirada."
@@ -826,7 +816,7 @@ window.DI_BOOK.chapters = [
       "noxara"
     ],
     "details": [
-      "Os braceletes já foram abertos no capítulo anterior. A Andrômeda permanece durante os trabalhos de socorro."
+      "O armamento principal é isolado e a antiga autoridade é revogada; a Andrômeda permanece durante os trabalhos de socorro."
     ]
   },
   {
