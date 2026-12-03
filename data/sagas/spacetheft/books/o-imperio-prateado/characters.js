@@ -507,42 +507,6 @@ window.DI_BOOK.characters = [
     "featured": false
   },
   {
-    "slug": "flint",
-    "name": "Flint",
-    "subtitle": "Tripulante da Fera",
-    "summary": "Morre durante a tentativa de resgatar Amanda na Lebargan. Sua ligação com Genrir e o impacto da perda revelam o custo das decisões do capitão.",
-    "importance": "Secundário relevante",
-    "personality": [],
-    "sources": [
-      "Capítulos 6"
-    ],
-    "featured": false
-  },
-  {
-    "slug": "crux",
-    "name": "Crux",
-    "subtitle": "Tripulante da Fera",
-    "summary": "Morre na incursão à Lebargan, junto de Flint. Sua perda é uma das consequências que a tripulação precisa enfrentar.",
-    "importance": "Secundário relevante",
-    "personality": [],
-    "sources": [
-      "Capítulos 6"
-    ],
-    "featured": false
-  },
-  {
-    "slug": "skip",
-    "name": "Skip",
-    "subtitle": "Tripulante da Fera",
-    "summary": "Sua reação às mortes de Flint e Crux dá dimensão pessoal às perdas da primeira missão na Lebargan.",
-    "importance": "Secundário relevante",
-    "personality": [],
-    "sources": [
-      "Capítulos 7"
-    ],
-    "featured": false
-  },
-  {
     "slug": "eric",
     "name": "Eric",
     "subtitle": "Dale · irmão de Amanda",
@@ -563,30 +527,6 @@ window.DI_BOOK.characters = [
     "personality": [],
     "sources": [
       "Capítulos 1"
-    ],
-    "featured": false
-  },
-  {
-    "slug": "malvox",
-    "name": "Malvox",
-    "subtitle": "Figura encontrada na Arca",
-    "summary": "O encontro com ele durante a investigação da Arca marca uma missão perigosa que fornece pistas para encontrar a Lebargan.",
-    "importance": "Secundário relevante",
-    "personality": [],
-    "sources": [
-      "Capítulos 4"
-    ],
-    "featured": false
-  },
-  {
-    "slug": "ruby-noll",
-    "name": "Ruby Noll",
-    "subtitle": "Pirata ligada à Arca",
-    "summary": "Participa dos acontecimentos na Arca, envolvendo os amigos num confronto que precede a localização da Lebargan.",
-    "importance": "Secundário relevante",
-    "personality": [],
-    "sources": [
-      "Capítulos 4"
     ],
     "featured": false
   }
