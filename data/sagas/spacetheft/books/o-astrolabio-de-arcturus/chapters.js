@@ -35,7 +35,7 @@ window.DI_BOOK.chapters = [
     ],
     "places": [
       "geores",
-      "princesa"
+      "princesa-do-inverno"
     ],
     "details": [
       "O prazo para pagar o Mestre Estelar contrasta com a despreocupação do capitão."
@@ -57,7 +57,7 @@ window.DI_BOOK.chapters = [
       "oreilly"
     ],
     "places": [
-      "princesa",
+      "princesa-do-inverno",
       "fera-sideral"
     ],
     "details": [
@@ -79,7 +79,7 @@ window.DI_BOOK.chapters = [
       "oreilly"
     ],
     "places": [
-      "princesa",
+      "princesa-do-inverno",
       "fera-sideral",
       "sombra"
     ],
@@ -176,7 +176,6 @@ window.DI_BOOK.chapters = [
     ],
     "places": [
       "velas",
-      "andromeda",
       "prosepina"
     ],
     "details": [
@@ -206,7 +205,7 @@ window.DI_BOOK.chapters = [
   {
     "number": 10,
     "title": "Cores emprestadas",
-    "summary": "As duas tripulações abordam a Náutilus usando uma identidade comercial falsa para obter uma cápsula capaz de descer ao oceano de Valon. O plano rende o equipamento, mas provoca danos e exige uma inspeção antes do mergulho. Buni e Vivian ajudam uma criatura recolhida viva, e a cooperação entre os grupos contrasta com o prejuízo deixado para os trabalhadores da nave abordada.",
+    "summary": "As duas tripulações abordam a Asa de Carga usando uma identidade comercial falsa para obter uma cápsula capaz de descer ao oceano de Valon. O plano rende o equipamento, mas provoca danos e exige uma inspeção antes do mergulho. Buni e Vivian ajudam uma criatura recolhida viva, e a cooperação entre os grupos contrasta com o prejuízo deixado para os trabalhadores da nave abordada.",
     "characters": [
       "jasmey-badrock",
       "amanda",
@@ -222,7 +221,7 @@ window.DI_BOOK.chapters = [
       "grall"
     ],
     "places": [
-      "nautilus",
+      "asa-de-carga",
       "andromeda"
     ],
     "details": [
@@ -246,9 +245,7 @@ window.DI_BOOK.chapters = [
       "oreilly"
     ],
     "places": [
-      "andromeda",
-      "fera-sideral",
-      "valon"
+      "andromeda"
     ],
     "details": [
       "O Olho permanece inativo e sua ativação depende de Vivian; não se trata de um instrumento disponível a qualquer pessoa."
@@ -608,7 +605,7 @@ window.DI_BOOK.chapters = [
       "sombra"
     ],
     "details": [
-      "A tripulação estabelece um comando revogável; a dívida, o gerbe e o paradeiro da Prosépina não são resolvidos por completo."
+      "A tripulação estabelece um comando revogável. A Prosépina permanece com Luna, e a dívida e a questão do gerbe continuam em aberto."
     ]
   }
 ];
