@@ -17,7 +17,6 @@ window.DI_BOOK.places = [
     "name": "Vésper",
     "subtitle": "Sistema",
     "type": "Sistema",
-    "region": "Não registado",
     "summary": "Região investigada por Nastácia e associada a pistas do passado. Os amigos retornam em busca da Fera após a visita a Dekraaz.",
     "sources": [
       "Capítulos 1, 20, 21"
@@ -94,7 +93,6 @@ window.DI_BOOK.places = [
     "name": "Noxara",
     "subtitle": "Comunidade",
     "type": "Comunidade",
-    "region": "Não registado",
     "summary": "Comunidade de oficinas, trabalhadores, reaproveitamento e redes de ajuda. Abriga os amigos, a família de Buni e as investigações, e sofre um ataque com consequências civis.",
     "sources": [
       "Capítulos 11, 12, 14, 21, 22, 23, 24, 25, 30, 36, 37"
@@ -105,10 +103,9 @@ window.DI_BOOK.places = [
     "name": "Silens",
     "subtitle": "Lua sem atmosfera",
     "type": "Lua sem atmosfera",
-    "region": "Não registado",
     "summary": "Local de arquivos restritos que associam a busca de Nastácia à assinatura Silver. A incursão oferece os registros necessários para avançar até Abissar.",
     "sources": [
-      "Capítulos 12, 14, 15"
+      "Capítulos 15"
     ]
   },
   {
@@ -119,7 +116,7 @@ window.DI_BOOK.places = [
     "region": "Lebargan",
     "summary": "Local de formação e controle de crianças Dales. Seus registros e a libertação dos aprendizes são centrais para o conflito contra Nastácia.",
     "sources": [
-      "Capítulos 13, 23, 32, 33, 34"
+      "Capítulos 13, 33"
     ]
   },
   {
@@ -138,7 +135,6 @@ window.DI_BOOK.places = [
     "name": "Abissar",
     "subtitle": "Corpo planetário escuro",
     "type": "Corpo planetário escuro",
-    "region": "Não registado",
     "summary": "Mundo de visibilidade reduzida e ambiente extremo, ligado à assinatura Silver. A expedição encontra uma criatura colossal e o abrigo da menina.",
     "sources": [
       "Capítulos 16, 17, 18, 19"
@@ -193,7 +189,6 @@ window.DI_BOOK.places = [
     "name": "Tangreia",
     "subtitle": "Localidade",
     "type": "Localidade",
-    "region": "Não registado",
     "summary": "Destino ligado ao reencontro de O’reilly com sua mãe durante as despedidas do último capítulo.",
     "sources": [
       "Capítulos 37"
