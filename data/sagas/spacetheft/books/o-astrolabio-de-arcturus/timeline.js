@@ -48,7 +48,7 @@ window.DI_BOOK.timeline = [
   {
     "date": "Expedição",
     "title": "Preparativos para Valon",
-    "summary": "A cápsula é obtida na Náutilus; Mizar esclarece a pista e Nacar oferece reparos.",
+    "summary": "A cápsula é obtida na Asa de Carga; Mizar esclarece a pista e Nacar oferece reparos.",
     "chapters": [
       10,
       11,
