@@ -17,15 +17,14 @@ window.DI_BOOK.places = [
     "name": "Geores",
     "subtitle": "Planeta",
     "type": "Planeta",
-    "region": "Não registado",
     "summary": "Onde Jasmey e os amigos desfrutam da fortuna, e de onde partem após a cobrança do Mestre Estelar. Também está ligado à busca de Madame.",
     "sources": [
       "Capítulos 2"
     ]
   },
   {
-    "slug": "princesa",
-    "name": "Princesa",
+    "slug": "princesa-do-inverno",
+    "name": "Princesa do Inverno",
     "subtitle": "Nave",
     "type": "Nave",
     "region": "Em viagem",
@@ -64,7 +63,7 @@ window.DI_BOOK.places = [
     "region": "Em viagem",
     "summary": "Nave de Tzough, sustentada por trabalho forçado. É o centro do trauma dos antigos prisioneiros e da revolta que transforma o destino da tripulação.",
     "sources": [
-      "Capítulos 3, 4, 11, 22, 24, 25, 26, 27"
+      "Capítulos 3, 4, 22, 24, 25, 26, 27"
     ]
   },
   {
@@ -72,7 +71,6 @@ window.DI_BOOK.places = [
     "name": "Velas",
     "subtitle": "Destino portuário",
     "type": "Destino portuário",
-    "region": "Não registado",
     "summary": "Porto e cenário urbano de vias aéreas, leilões e contatos que encaminham a busca por Luna e pelo Astrolábio.",
     "sources": [
       "Capítulos 5, 6, 7, 8, 9"
@@ -86,12 +84,12 @@ window.DI_BOOK.places = [
     "region": "Em viagem",
     "summary": "Nave de Luna e de sua tripulação, parceira da Prosépina durante a procura pelo Astrolábio.",
     "sources": [
-      "Capítulos 8, 10, 11, 12, 15, 17, 19, 21"
+      "Capítulos 10, 11, 12, 15, 17, 19, 21"
     ]
   },
   {
-    "slug": "nautilus",
-    "name": "Náutilus",
+    "slug": "asa-de-carga",
+    "name": "Asa de Carga",
     "subtitle": "Nave de carga",
     "type": "Nave de carga",
     "region": "Em viagem",
@@ -105,7 +103,6 @@ window.DI_BOOK.places = [
     "name": "Nacar",
     "subtitle": "Porto de trégua",
     "type": "Porto de trégua",
-    "region": "Não registado",
     "summary": "Local de descanso, negociações, cassino e reparos; também ligado às informações sobre Madame.",
     "sources": [
       "Capítulos 12"
@@ -116,7 +113,6 @@ window.DI_BOOK.places = [
     "name": "Lylac",
     "subtitle": "Planeta · praia",
     "type": "Planeta · praia",
-    "region": "Não registado",
     "summary": "Cenário do intervalo romântico de Jasmey e Luna e do ataque que termina com a captura de Amanda.",
     "sources": [
       "Capítulos 13, 14"
@@ -127,7 +123,6 @@ window.DI_BOOK.places = [
     "name": "Doldon",
     "subtitle": "Posto de trânsito",
     "type": "Posto de trânsito",
-    "region": "Não registado",
     "summary": "Local onde a mensagem apagada é recuperada e a tripulação se divide.",
     "sources": [
       "Capítulos 15, 16"
@@ -138,7 +133,6 @@ window.DI_BOOK.places = [
     "name": "Arvend",
     "subtitle": "Localidade",
     "type": "Localidade",
-    "region": "Não registado",
     "summary": "Parte da busca por Madame que conduz Kord e os companheiros à armadilha dos traficantes.",
     "sources": [
       "Capítulos 16"
@@ -149,10 +143,9 @@ window.DI_BOOK.places = [
     "name": "Valon",
     "subtitle": "Planeta oceânico",
     "type": "Planeta oceânico",
-    "region": "Não registado",
     "summary": "Mundo de oceano profundo e condições extremas onde se perdeu o projetista do Astrolábio. A expedição enfrenta uma supertempestade e criaturas abissais.",
     "sources": [
-      "Capítulos 11, 17, 18, 19, 21"
+      "Capítulos 17, 18, 19, 21"
     ]
   },
   {
@@ -171,7 +164,6 @@ window.DI_BOOK.places = [
     "name": "Vazio Livre",
     "subtitle": "Região espacial",
     "type": "Região espacial",
-    "region": "Não registado",
     "summary": "Região da interceptação dos caçadores pela Sombra, que permite a fuga de Jasmey e Hardman.",
     "sources": [
       "Capítulos 23"
